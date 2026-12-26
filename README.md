@@ -4,7 +4,7 @@
 Java, SpringBoot, SpringMVC, Hibernate, file based H2 db
 
 
-![Java CI with Maven](https://github.com/coding5957/post-it/workflows/Java%20CI%20with%20Maven/badge.svg)
+![Maven Package](https://github.com/coding5957/post-it/actions/workflows/maven.yml/badge.svg)
 
 
 
@@ -12,8 +12,8 @@ Java, SpringBoot, SpringMVC, Hibernate, file based H2 db
 
 
 Preqs
-1. JDK 25 (https://jdk.java.net/25/)
-2. Maven (https://dlcdn.apache.org/maven/maven-3/3.9.12/binaries/apache-maven-3.9.12-bin.zip)
+1. JDK 26 (https://jdk.java.net/26/)
+2. Maven (https://dlcdn.apache.org/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.zip)
 3. Gitscm (https://git-scm.com/download/win)
 
 
@@ -26,7 +26,7 @@ Steps
 
 - Execute
 
-	`java -jar target\postit-0.0.4-SNAPSHOT.jar` 
+	`java -jar target\postit-0.0.6-SNAPSHOT.jar` 
 
 
 \
@@ -44,7 +44,7 @@ NOTE: *The h2 file based db post-it will be located in the current directory*
 Preqs
 
 1. As above
-2. Docker (https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
+2. Docker (https://docs.docker.com/desktop/setup/install/windows-install/)
 
 
 Steps
